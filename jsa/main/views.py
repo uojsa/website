@@ -110,6 +110,9 @@ def archive_list(request, year=None, semester=None):
 
     return render(request, "archive_list.html", context)
 
+def join(request):
+    return render(request, "main/join.html")
+
 def archive_detail(request, year, semester, event_slug):
     album = get_object_or_404(
         Album.objects.select_related("session").prefetch_related(

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Home{% endblock %}
+{% block title %}Meet the Team{% endblock %}
 
 {% block content %}
 <section class="py-20 max-w-7xl mx-auto px-4">
@@ -31,50 +31,5 @@
         </div>
 </section>
 
-<section class="bg-slate-900 py-20">
-    <div class="max-w-4xl mx-auto px-4">
-        <div class="bg-white rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
-            <div class="bg-pink-600 p-10 text-white md:w-2/5 flex flex-col justify-between">
-                <div>
-                    <h2 class="text-3xl font-bold mb-4">Join the <br>Team</h2>
-                    <p class="text-pink-100 text-sm leading-relaxed">
-                        We are always looking for passionate volunteers, photographers, and future executives. Tell us how you'd like to help!
-                    </p>
-                </div>
-                <div class="space-y-4 text-sm mt-8">
-                    <p><i class="fa-solid fa-check mr-2"></i> Gain leadership experience</p>
-                    <p><i class="fa-solid fa-check mr-2"></i> Help plan major festivals</p>
-                    <p><i class="fa-solid fa-check mr-2"></i> Make lifelong friends</p>
-                </div>
-            </div>
-
-            <form class="p-10 md:w-3/5 space-y-4">
-                <div class="grid grid-cols-2 gap-4">
-                    <div class="space-y-1">
-                        <label class="text-xs font-bold uppercase text-slate-400">Full Name</label>
-                        <input type="text" class="w-full border border-slate-200 p-3 rounded-xl focus:ring-2 focus:ring-pink-600 outline-none transition" placeholder="Sora T.">
-                    </div>
-                    <div class="space-y-1">
-                        <label class="text-xs font-bold uppercase text-slate-400">uOttawa Email</label>
-                        <input type="email" class="w-full border border-slate-200 p-3 rounded-xl focus:ring-2 focus:ring-pink-600 outline-none transition" placeholder="stana000@uottawa.ca">
-                    </div>
-                </div>
-                <div class="space-y-1">
-                    <label class="text-xs font-bold uppercase text-slate-400">Interested In...</label>
-                    <select class="w-full border border-slate-200 p-3 rounded-xl focus:ring-2 focus:ring-pink-600 outline-none transition bg-white">
-                        <option>Event Volunteering</option>
-                        <option>Executive Role (Next Semester)</option>
-                        <option>Photography/Social Media</option>
-                        <option>General Interest</option>
-                    </select>
-                </div>
-                <div class="space-y-1">
-                    <label class="text-xs font-bold uppercase text-slate-400">Brief Message</label>
-                    <textarea class="w-full border border-slate-200 p-3 rounded-xl focus:ring-2 focus:ring-pink-600 outline-none transition h-24" placeholder="Tell us why you want to join!"></textarea>
-                </div>
-                <button class="w-full bg-pink-600 text-white font-bold py-4 rounded-xl hover:bg-pink-700 transition shadow-lg shadow-pink-200">Submit Application</button>
-            </form>
-        </div>
-    </div>
-</section>
+{% include "components/join_form.html" %}
 {% endblock %}

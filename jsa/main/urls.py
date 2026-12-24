@@ -28,6 +28,8 @@ urlpatterns = [
 
     # The "/team" path, about page
     path("team", views.team, name="team"),
+    # The path for "Join us"
+    path("join/", views.join, name="join"),
 ]
 
 # Append media serving only during local development

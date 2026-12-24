@@ -19,7 +19,7 @@
                 {% include "components/navlink.html" with target_url=jcg_url label="JCG" %}
                 {% url 'team' as team_url %}
                 {% include "components/navlink.html" with target_url=team_url label="Meet the Team" %}
-                <a href="#" class="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700 transition">Join Us</a>
+                <a href="{% url 'join' %}" class="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700 transition">Join Us</a>
             </div>
 
             <div class="md:hidden">
