@@ -1,5 +1,165 @@
 [
 {
+  "model": "main.photo",
+  "pk": 6,
+  "fields": {
+    "file": "albums/photos/2026/09/23/image1.jpg",
+    "uploaded_at": "2026-09-23T21:37:41.091Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 7,
+  "fields": {
+    "file": "albums/photos/2026/09/23/image2.jpg",
+    "uploaded_at": "2026-09-23T21:37:41.091Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 8,
+  "fields": {
+    "file": "albums/photos/2026/09/23/image3.jpg",
+    "uploaded_at": "2026-09-23T21:37:41.101Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 9,
+  "fields": {
+    "file": "albums/photos/2026/09/23/image4.jpg",
+    "uploaded_at": "2026-09-23T21:37:41.101Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 10,
+  "fields": {
+    "file": "albums/photos/2026/09/23/image5.jpg",
+    "uploaded_at": "2026-09-23T21:37:41.108Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 11,
+  "fields": {
+    "file": "albums/photos/2026/10/07/image6.jpg",
+    "uploaded_at": "2026-10-08T03:12:17.016Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 12,
+  "fields": {
+    "file": "albums/photos/2026/10/07/image7.jpg",
+    "uploaded_at": "2026-10-08T03:12:17.016Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 13,
+  "fields": {
+    "file": "albums/photos/2026/10/07/image9.jpg",
+    "uploaded_at": "2026-10-08T03:12:17.055Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 14,
+  "fields": {
+    "file": "albums/photos/2026/10/07/image8.jpg",
+    "uploaded_at": "2026-10-08T03:12:17.055Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 15,
+  "fields": {
+    "file": "albums/photos/2026/10/07/image10.jpg",
+    "uploaded_at": "2026-10-08T03:12:17.065Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 17,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0001.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.840Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 18,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0003.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.861Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 19,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0004.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.861Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 20,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0005.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.882Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 21,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0006.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.882Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 22,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0007.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.904Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 23,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0008.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.904Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 24,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0009.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.927Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 25,
+  "fields": {
+    "file": "albums/photos/2026/10/08/2025_11_20_0010.jpg",
+    "uploaded_at": "2026-10-09T03:16:04.927Z"
+  }
+},
+{
+  "model": "main.photo",
+  "pk": 26,
+  "fields": {
+    "file": "images/2026/12/21/fkcing-limit-snap.png",
+    "uploaded_at": "2026-12-21T23:44:06.180Z"
+  }
+},
+{
   "model": "main.container",
   "pk": 1,
   "fields": {
@@ -17,6 +177,26 @@
     "icon": "bell",
     "header": "No Sign-ups Required",
     "text": "Just show up! JCG is free for all uOttawa students. You don't need to be a JSA member to drop in and see what it's like."
+  }
+},
+{
+  "model": "main.container",
+  "pk": 3,
+  "fields": {
+    "event": 2,
+    "icon": "calendar",
+    "header": "Some Date",
+    "text": "Loren ipsum idk the rest."
+  }
+},
+{
+  "model": "main.container",
+  "pk": 4,
+  "fields": {
+    "event": 2,
+    "icon": "bell",
+    "header": "Notifying you about stuff",
+    "text": "Loren ipsum idk the rest."
   }
 },
 {
@@ -108,181 +288,87 @@
   }
 },
 {
-  "model": "main.photo",
-  "pk": 6,
-  "fields": {
-    "album": 3,
-    "file": "albums/photos/2026/09/23/image1.jpg",
-    "uploaded_at": "2026-09-23T21:37:41.091Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 7,
-  "fields": {
-    "album": 3,
-    "file": "albums/photos/2026/09/23/image2.jpg",
-    "uploaded_at": "2026-09-23T21:37:41.091Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 8,
-  "fields": {
-    "album": 3,
-    "file": "albums/photos/2026/09/23/image3.jpg",
-    "uploaded_at": "2026-09-23T21:37:41.101Z"
-  }
-},
-{
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 9,
   "fields": {
-    "album": 3,
-    "file": "albums/photos/2026/09/23/image4.jpg",
-    "uploaded_at": "2026-09-23T21:37:41.101Z"
+    "container": 3,
+    "event_session": null,
+    "icon": "star",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 10,
   "fields": {
-    "album": 3,
-    "file": "albums/photos/2026/09/23/image5.jpg",
-    "uploaded_at": "2026-09-23T21:37:41.108Z"
+    "container": 3,
+    "event_session": null,
+    "icon": "question",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 11,
   "fields": {
-    "album": 4,
-    "file": "albums/photos/2026/10/07/image6.jpg",
-    "uploaded_at": "2026-10-08T03:12:17.016Z"
+    "container": 4,
+    "event_session": null,
+    "icon": "location",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 12,
   "fields": {
-    "album": 4,
-    "file": "albums/photos/2026/10/07/image7.jpg",
-    "uploaded_at": "2026-10-08T03:12:17.016Z"
+    "container": null,
+    "event_session": 5,
+    "icon": "question",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 13,
   "fields": {
-    "album": 4,
-    "file": "albums/photos/2026/10/07/image9.jpg",
-    "uploaded_at": "2026-10-08T03:12:17.055Z"
+    "container": null,
+    "event_session": 5,
+    "icon": "star",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 14,
   "fields": {
-    "album": 4,
-    "file": "albums/photos/2026/10/07/image8.jpg",
-    "uploaded_at": "2026-10-08T03:12:17.055Z"
+    "container": null,
+    "event_session": 5,
+    "icon": "users",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
-  "model": "main.photo",
+  "model": "main.card",
   "pk": 15,
   "fields": {
-    "album": 4,
-    "file": "albums/photos/2026/10/07/image10.jpg",
-    "uploaded_at": "2026-10-08T03:12:17.065Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 17,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0001.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.840Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 18,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0003.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.861Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 19,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0004.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.861Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 20,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0005.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.882Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 21,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0006.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.882Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 22,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0007.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.904Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 23,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0008.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.904Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 24,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0009.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.927Z"
-  }
-},
-{
-  "model": "main.photo",
-  "pk": 25,
-  "fields": {
-    "album": 5,
-    "file": "albums/photos/2026/10/08/2025_11_20_0010.jpg",
-    "uploaded_at": "2026-10-09T03:16:04.927Z"
+    "container": null,
+    "event_session": 6,
+    "icon": "bell",
+    "header": "Header Text",
+    "text": "Loren Ipsum"
   }
 },
 {
   "model": "auth.user",
   "fields": {
     "password": "pbkdf2_sha256$1200000$ivW4SRxIJPIgeusCd1dKZ0$BwvxNfqHPvUDmyf4AVkYBAjLKlE4Sz+02FmBHFaRff0=",
-    "last_login": "2026-10-08T00:06:32.071Z",
+    "last_login": "2026-12-21T22:33:39.392Z",
     "is_superuser": true,
     "username": "admin",
     "first_name": "",
@@ -293,6 +379,14 @@
     "date_joined": "2026-08-30T20:19:52.509Z",
     "groups": [],
     "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "4yacoqc8isahh7lcnab0qu8698zf92t8",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSGFdni4dO83kBkGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocTpdyOMj1R3wHestyZjq-syk9wVedAur43T83K4fwcFe_nWxG7Mo-Ipe0xekzNKG7CcMGeIamA7gWaLBOBH48mlgbX1wKSiZ9Li_QHzuDhC:1xUD6V:45f7SZNWco7Kdmi4j7mreZ50iW4N8_fAcM3xFtr5gaw",
+    "expire_date": "2026-12-04T01:07:51.817Z"
   }
 },
 {
@@ -313,6 +407,22 @@
 },
 {
   "model": "sessions.session",
+  "pk": "c8v0xjeot6u9v8sh3bpx8lumulvhndvp",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSGFdni4dO83kBkGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocTpdyOMj1R3wHestyZjq-syk9wVedAur43T83K4fwcFe_nWxG7Mo-Ipe0xekzNKG7CcMGeIamA7gWaLBOBH48mlgbX1wKSiZ9Li_QHzuDhC:1xQ9xY:nzfsXNcQPMVU6tZg3ajJfCj5TE9f8wFYh5UygrtpZm4",
+    "expire_date": "2026-11-22T20:57:52.968Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "h2ayi30wmihx6ufsrhjh583ir0gpzk9y",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSGFdni4dO83kBkGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocTpdyOMj1R3wHestyZjq-syk9wVedAur43T83K4fwcFe_nWxG7Mo-Ipe0xekzNKG7CcMGeIamA7gWaLBOBH48mlgbX1wKSiZ9Li_QHzuDhC:1xI9DB:GrqMkzq3P4qEep47L95vrZB-LJ16cwlzC7aRR1QIaAc",
+    "expire_date": "2026-10-31T18:32:53.569Z"
+  }
+},
+{
+  "model": "sessions.session",
   "pk": "j75kk75lj80cjzblzivsfkd41emvufci",
   "fields": {
     "session_data": ".eJxVjMsOwiAQRf-FtSGFdni4dO83kBkGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocTpdyOMj1R3wHestyZjq-syk9wVedAur43T83K4fwcFe_nWxG7Mo-Ipe0xekzNKG7CcMGeIamA7gWaLBOBH48mlgbX1wKSiZ9Li_QHzuDhC:1x9S63:pIDiphmcZljSepou7pcezZ-o2fzdB69eMKX5iESO1Kw",
@@ -321,18 +431,18 @@
 },
 {
   "model": "sessions.session",
-  "pk": "vhsm49quv8ssjkwl1wawksv5wkwwesdt",
+  "pk": "mw5dccj7ozxeiz5mr72o2a6pvgrtzppj",
   "fields": {
-    "session_data": "e30:1x4PFa:tpKe4ugjyRYwT2NpDgfrqf5TMytLYZiUTpNRJjX4OMs",
-    "expire_date": "2026-09-23T20:50:34.033Z"
+    "session_data": ".eJxVjMsOwiAQRf-FtSGFdni4dO83kBkGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocTpdyOMj1R3wHestyZjq-syk9wVedAur43T83K4fwcFe_nWxG7Mo-Ipe0xekzNKG7CcMGeIamA7gWaLBOBH48mlgbX1wKSiZ9Li_QHzuDhC:1xflwp:dRTLCxZC8dOHpgC7HFfGh7ZvIXykWs9bKbv7BrbikUM",
+    "expire_date": "2027-01-04T22:33:39.395Z"
   }
 },
 {
   "model": "sessions.session",
-  "pk": "za8a9uhsxxjyl5n69n79clp9zel27sxk",
+  "pk": "vhsm49quv8ssjkwl1wawksv5wkwwesdt",
   "fields": {
-    "session_data": ".eJxVjMsOwiAQRf-FtSGFdni4dO83kBkGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocTpdyOMj1R3wHestyZjq-syk9wVedAur43T83K4fwcFe_nWxG7Mo-Ipe0xekzNKG7CcMGeIamA7gWaLBOBH48mlgbX1wKSiZ9Li_QHzuDhC:1xEbea:6qCc-PbEFjMTXQCHpmJHk_3odO4bCFTOW3V2J642CvQ",
-    "expire_date": "2026-10-22T00:06:32.072Z"
+    "session_data": "e30:1x4PFa:tpKe4ugjyRYwT2NpDgfrqf5TMytLYZiUTpNRJjX4OMs",
+    "expire_date": "2026-09-23T20:50:34.033Z"
   }
 },
 {
@@ -2244,69 +2354,723 @@
   }
 },
 {
-  "model": "main.album",
-  "pk": 3,
+  "model": "admin.logentry",
+  "pk": 107,
   "fields": {
-    "session": 1,
-    "semester_slug": "fall",
-    "event_slug": "first-session-jcg",
-    "description": "Our first JCG session of the Fall 2026 Semester. We were so surprised with the turnout, it was huge. We were so happy to see everyone laughing and making friends too.",
-    "num_attendees": 30,
-    "tag_name": "japanese-conversation-group",
-    "additional_info_icon": "location",
-    "additional_info": "Group Activity",
-    "created_by": [
+    "action_time": "2026-10-12T21:11:09.035Z",
+    "user": [
       "admin"
     ],
-    "last_edited_by": [
-      "admin"
+    "content_type": [
+      "main",
+      "album"
     ],
-    "created_at": "2026-09-15T01:58:24.913Z",
-    "last_edited_at": "2026-10-09T02:28:26.429Z"
+    "object_id": "5",
+    "object_repr": "Album for Old Session (JCG)",
+    "action_flag": 2,
+    "change_message": "[]"
   }
 },
 {
-  "model": "main.album",
-  "pk": 4,
+  "model": "admin.logentry",
+  "pk": 108,
   "fields": {
-    "session": 2,
-    "semester_slug": "fall",
-    "event_slug": "second-session-jcg",
-    "description": "This was a regular JCG, nothing to see. But turnout was especially high given the start of the semester. There's so much going on in here.",
-    "num_attendees": 30,
-    "tag_name": "Social",
-    "additional_info_icon": "users",
-    "additional_info": "Fun & Games",
-    "created_by": [
+    "action_time": "2026-10-13T01:53:23.503Z",
+    "user": [
       "admin"
     ],
-    "last_edited_by": [
-      "admin"
+    "content_type": [
+      "main",
+      "album"
     ],
-    "created_at": "2026-10-08T03:02:11.411Z",
-    "last_edited_at": "2026-10-09T02:28:19.134Z"
+    "object_id": "3",
+    "object_repr": "Album for First Session (JCG)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Tag name\"]}}]"
   }
 },
 {
-  "model": "main.album",
-  "pk": 5,
+  "model": "admin.logentry",
+  "pk": 109,
   "fields": {
-    "session": 3,
-    "semester_slug": "fall",
-    "event_slug": "old-session-jcg",
-    "description": "Old session to test different year.",
-    "num_attendees": 23,
-    "tag_name": "Social",
-    "additional_info_icon": "location",
-    "additional_info": "",
-    "created_by": [
+    "action_time": "2026-10-13T02:18:39.400Z",
+    "user": [
       "admin"
     ],
-    "last_edited_by": [
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "3",
+    "object_repr": "JCG: Old Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 110,
+  "fields": {
+    "action_time": "2026-10-13T02:18:48.228Z",
+    "user": [
       "admin"
     ],
-    "created_at": "2026-10-09T03:09:16.522Z",
-    "last_edited_at": "2026-10-09T03:17:56.873Z"
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "2",
+    "object_repr": "JCG: Second Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 111,
+  "fields": {
+    "action_time": "2026-10-13T02:18:56.868Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "1",
+    "object_repr": "JCG: First Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 112,
+  "fields": {
+    "action_time": "2026-10-13T02:49:01.675Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 113,
+  "fields": {
+    "action_time": "2026-10-13T02:53:38.213Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Featured\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 114,
+  "fields": {
+    "action_time": "2026-10-15T03:13:31.514Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Featured\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 115,
+  "fields": {
+    "action_time": "2026-10-15T03:13:46.982Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 116,
+  "fields": {
+    "action_time": "2026-10-15T03:33:11.227Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Featured\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 117,
+  "fields": {
+    "action_time": "2026-10-15T03:42:26.844Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 118,
+  "fields": {
+    "action_time": "2026-10-15T03:42:58.543Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 119,
+  "fields": {
+    "action_time": "2026-10-15T03:43:05.866Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 120,
+  "fields": {
+    "action_time": "2026-10-15T03:43:19.589Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "1",
+    "object_repr": "Japanese Conversation Group",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 121,
+  "fields": {
+    "action_time": "2026-10-15T03:43:53.764Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 2,
+    "change_message": "[{\"added\": {\"name\": \"container\", \"object\": \"Some Date\"}}, {\"added\": {\"name\": \"container\", \"object\": \"Notifying you about stuff\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 122,
+  "fields": {
+    "action_time": "2026-10-15T03:44:13.925Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 2,
+    "change_message": "[{\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}, {\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 123,
+  "fields": {
+    "action_time": "2026-10-15T03:44:26.564Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 2,
+    "change_message": "[{\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 124,
+  "fields": {
+    "action_time": "2026-10-15T03:51:25.761Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "5",
+    "object_repr": "2026 Undoukai",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 125,
+  "fields": {
+    "action_time": "2026-10-15T03:52:20.144Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "5",
+    "object_repr": "2026 Undoukai",
+    "action_flag": 2,
+    "change_message": "[{\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}, {\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}, {\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 126,
+  "fields": {
+    "action_time": "2026-10-15T03:54:39.747Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "event"
+    ],
+    "object_id": "2",
+    "object_repr": "Undoukai",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Frequency\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 127,
+  "fields": {
+    "action_time": "2026-10-17T18:41:34.784Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "6",
+    "object_repr": "JCG: Example Session",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"card\", \"object\": \"Header Text\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 128,
+  "fields": {
+    "action_time": "2026-10-17T18:42:40.650Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "6",
+    "object_repr": "JCG: Example Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Registration deadline\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 129,
+  "fields": {
+    "action_time": "2026-10-17T18:43:14.587Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "6",
+    "object_repr": "JCG: Example Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Signup link\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 130,
+  "fields": {
+    "action_time": "2026-10-17T19:01:39.131Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Featured\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 131,
+  "fields": {
+    "action_time": "2026-11-08T20:58:20.122Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Registration deadline\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 132,
+  "fields": {
+    "action_time": "2026-11-08T20:58:46.825Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Signup link\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 133,
+  "fields": {
+    "action_time": "2026-11-08T21:36:03.125Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "5",
+    "object_repr": "2026 Undoukai",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Registration deadline\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 134,
+  "fields": {
+    "action_time": "2026-11-13T02:44:59.271Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Date\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 135,
+  "fields": {
+    "action_time": "2026-11-13T02:45:32.396Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Registration deadline\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 136,
+  "fields": {
+    "action_time": "2026-12-21T22:33:47.773Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "4",
+    "object_repr": "JCG: Featured Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Poster image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 137,
+  "fields": {
+    "action_time": "2026-12-21T22:37:09.570Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "3",
+    "object_repr": "JCG: Old Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Room\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 138,
+  "fields": {
+    "action_time": "2026-12-21T22:46:20.746Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "Future Session",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 139,
+  "fields": {
+    "action_time": "2026-12-21T22:46:42.912Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 140,
+  "fields": {
+    "action_time": "2026-12-21T22:55:37.203Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Poster image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 141,
+  "fields": {
+    "action_time": "2026-12-21T23:13:51.457Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 142,
+  "fields": {
+    "action_time": "2026-12-21T23:21:42.185Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Poster image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 143,
+  "fields": {
+    "action_time": "2026-12-21T23:22:05.905Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Poster image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 144,
+  "fields": {
+    "action_time": "2026-12-21T23:35:09.436Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Poster\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 145,
+  "fields": {
+    "action_time": "2026-12-21T23:44:06.181Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "photo"
+    ],
+    "object_id": "26",
+    "object_repr": "Photo #26",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 146,
+  "fields": {
+    "action_time": "2026-12-21T23:44:17.579Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "main",
+      "eventsession"
+    ],
+    "object_id": "7",
+    "object_repr": "JCG: Future Session",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Poster\"]}}]"
   }
 },
 {
@@ -2314,7 +3078,7 @@
   "pk": 1,
   "fields": {
     "event": 1,
-    "name": "First Session (JCG)",
+    "name": "JCG: First Session",
     "banner": "Join us for our first JCG of the semester! Our next meeting will be first class themed. We will be playing games and socializing.",
     "date": "2026-09-09",
     "start_time": "16:30:00",
@@ -2323,12 +3087,12 @@
     "location": "STEM Complex",
     "room": "STEM 464",
     "signup_link": null,
-    "poster_image": "",
+    "poster": null,
     "cost": "0.00",
     "capacity": 30,
     "featured": true,
     "created_at": "2026-09-02T22:54:46.601Z",
-    "last_edited_at": "2026-10-08T03:53:47.782Z",
+    "last_edited_at": "2026-10-13T02:18:56.866Z",
     "created_by": [
       "admin"
     ],
@@ -2342,7 +3106,7 @@
   "pk": 2,
   "fields": {
     "event": 1,
-    "name": "Second Session (JCG)",
+    "name": "JCG: Second Session",
     "banner": "Join us for some more fun and games.",
     "date": "2026-10-21",
     "start_time": "16:30:00",
@@ -2351,12 +3115,12 @@
     "location": "STEM Complex",
     "room": "STEM 665",
     "signup_link": null,
-    "poster_image": "",
+    "poster": null,
     "cost": "0.00",
     "capacity": 30,
     "featured": false,
     "created_at": "2026-10-08T02:57:15.606Z",
-    "last_edited_at": "2026-10-08T03:49:56.425Z",
+    "last_edited_at": "2026-10-13T02:18:48.226Z",
     "created_by": [
       "admin"
     ],
@@ -2370,21 +3134,133 @@
   "pk": 3,
   "fields": {
     "event": 1,
-    "name": "Old Session (JCG)",
+    "name": "JCG: Old Session",
     "banner": "Just some text to create an older 2025 album.",
     "date": "2025-11-21",
     "start_time": "18:00:00",
     "end_time": "19:00:00",
     "registration_deadline": null,
     "location": "STEM Complex",
-    "room": "664",
+    "room": "STEM 664",
     "signup_link": null,
-    "poster_image": "",
+    "poster": null,
     "cost": "0.00",
     "capacity": 30,
     "featured": false,
     "created_at": "2026-10-09T03:08:46.093Z",
-    "last_edited_at": "2026-10-09T03:08:46.093Z",
+    "last_edited_at": "2026-12-21T22:37:09.568Z",
+    "created_by": [
+      "admin"
+    ],
+    "last_edited_by": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "main.eventsession",
+  "pk": 4,
+  "fields": {
+    "event": 1,
+    "name": "JCG: Featured Session",
+    "banner": "Featured session to test.",
+    "date": "2026-11-25",
+    "start_time": "18:00:00",
+    "end_time": "20:00:00",
+    "registration_deadline": "2026-11-26T23:00:00Z",
+    "location": "STEM 664",
+    "room": "",
+    "signup_link": "https://www.example.com",
+    "poster": null,
+    "cost": "0.00",
+    "capacity": 30,
+    "featured": true,
+    "created_at": "2026-10-13T02:49:01.672Z",
+    "last_edited_at": "2026-12-21T22:33:47.772Z",
+    "created_by": [
+      "admin"
+    ],
+    "last_edited_by": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "main.eventsession",
+  "pk": 5,
+  "fields": {
+    "event": 2,
+    "name": "2026 Undoukai",
+    "banner": "Come celebrate sports activities with us and do some exercises!!",
+    "date": "2026-10-10",
+    "start_time": "12:00:00",
+    "end_time": "18:00:00",
+    "registration_deadline": null,
+    "location": "Major's Hill Park",
+    "room": "",
+    "signup_link": null,
+    "poster": null,
+    "cost": "0.00",
+    "capacity": 40,
+    "featured": false,
+    "created_at": "2026-10-15T03:51:25.758Z",
+    "last_edited_at": "2026-11-08T21:36:03.123Z",
+    "created_by": [
+      "admin"
+    ],
+    "last_edited_by": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "main.eventsession",
+  "pk": 6,
+  "fields": {
+    "event": 1,
+    "name": "JCG: Example Session",
+    "banner": "Example seession with riki",
+    "date": "2026-10-20",
+    "start_time": "12:00:00",
+    "end_time": "18:00:00",
+    "registration_deadline": "2026-10-17T10:00:00Z",
+    "location": "STEM Complex",
+    "room": "STEM 664",
+    "signup_link": "https://asdf.com",
+    "poster": null,
+    "cost": "0.00",
+    "capacity": 30,
+    "featured": false,
+    "created_at": "2026-10-17T18:41:34.782Z",
+    "last_edited_at": "2026-10-17T18:43:14.586Z",
+    "created_by": [
+      "admin"
+    ],
+    "last_edited_by": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "main.eventsession",
+  "pk": 7,
+  "fields": {
+    "event": 1,
+    "name": "JCG: Future Session",
+    "banner": "Session for way into the future session.",
+    "date": "2028-01-01",
+    "start_time": "18:00:00",
+    "end_time": "20:00:00",
+    "registration_deadline": "2028-12-01T23:00:00Z",
+    "location": "STEM Complex",
+    "room": "STEM 664",
+    "signup_link": "https://www.example.com",
+    "poster": 26,
+    "cost": "0.00",
+    "capacity": 30,
+    "featured": false,
+    "created_at": "2026-12-21T22:46:20.745Z",
+    "last_edited_at": "2026-12-21T23:44:17.576Z",
     "created_by": [
       "admin"
     ],
@@ -2400,6 +3276,7 @@
     "name": "Japanese Conversation Group",
     "slug": "japanese-conversation-group",
     "banner": "Whether you're a total beginner learning your first Hiragana or a native speaker looking for community, JCG is your weekly space to practice and connect.",
+    "photo": null,
     "event_type": "LANGUAGE",
     "day_of_week": 2,
     "frequency": 4,
@@ -2415,7 +3292,32 @@
       "admin"
     ],
     "created_at": "2026-09-02T01:52:43.482Z",
-    "last_edited_at": "2026-09-09T19:28:26.280Z",
+    "last_edited_at": "2026-10-15T03:43:19.584Z",
+    "sponsors": []
+  }
+},
+{
+  "model": "main.event",
+  "pk": 2,
+  "fields": {
+    "name": "Undoukai",
+    "slug": "undoukai",
+    "banner": "Traditional japanese games \"olympics\" of sorts. Physical activity is great.",
+    "photo": null,
+    "event_type": "FESTIVAL",
+    "day_of_week": null,
+    "frequency": 5,
+    "start_time": "12:00:00",
+    "end_time": "18:00:00",
+    "location": "Major's Hill Park",
+    "room": "",
+    "note": "Wear comfortable clothes!",
+    "created_by": [
+      "admin"
+    ],
+    "last_edited_by": null,
+    "created_at": "2026-10-15T03:42:26.841Z",
+    "last_edited_at": "2026-10-15T03:54:39.740Z",
     "sponsors": []
   }
 },

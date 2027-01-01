@@ -17,6 +17,13 @@ class IconChoices(models.TextChoices):
     MEETUP = "users", "People / Gathering"
     NONE = "none", "None"
 
+class Photo(models.Model):
+    # Pillow handles image validation when saving this field
+    file = models.ImageField(upload_to="images/%Y/%m/%d/")
+    uploaded_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"Photo #{self.id}"
 
 # ==========================================
 # 1. EXEC ROLES (Managed by Superusers)
@@ -144,6 +151,10 @@ class Event(models.Model):
     )
     banner = models.TextField(
         null=False, help_text="Event description that will appear in banner."
+    )
+    # Event has 1-to-1 Photo
+    photo = models.ForeignKey(
+        Photo, on_delete=models.SET_NULL, null=True, blank=True
     )
     event_type = models.CharField(
         max_length=20, choices=EVENT_TYPE_CHOICES, default="CULTURE"
@@ -284,7 +295,10 @@ class EventSession(models.Model):
         null=True,
         help_text="Optional. Leave empty for Drop-in / Walk-in events.",
     )
-    poster_image = models.ImageField(upload_to="event_posters/", blank=True, null=True)
+    # EventSession has 1-to-1 Photo
+    poster = models.ForeignKey(
+        Photo, on_delete=models.SET_NULL, null=True, blank=True
+    )
     cost = models.DecimalField(
         max_digits=2,
         decimal_places=2,
@@ -361,85 +375,3 @@ class Card(models.Model):
     def __str__(self):
         return self.header
 
-
-class Album(models.Model):
-    session = models.ForeignKey(
-        EventSession, on_delete=models.CASCADE, related_name="sessions"
-    )
-    semester_slug = models.SlugField(max_length=20, blank=True)
-    event_slug = models.SlugField(max_length=50, blank=True)
-    description = models.TextField()
-    num_attendees = models.PositiveIntegerField(
-        default=30,
-        help_text="If no exact value, put an estimate to display in Photo Gallery page.",
-    )
-    tag_name = models.CharField(
-        max_length=50, help_text="Custom text label that goes above album card."
-    )
-    additional_info_icon = models.CharField(
-        max_length=20,
-        choices=IconChoices.choices,
-        default=IconChoices.LOCATION,
-        help_text="Custom icon for additional info.",
-    )
-    additional_info = models.CharField(
-        max_length=50,
-        blank=True,
-        help_text="Custom label next to icon. Leave blank to use Location.",
-    )
-    created_by = models.ForeignKey(
-        User,
-        on_delete=models.SET_NULL,
-        null=True,
-        blank=True,
-        editable=False,
-        related_name="albums_created",
-    )
-    last_edited_by = models.ForeignKey(
-        User,
-        on_delete=models.SET_NULL,
-        null=True,
-        blank=True,
-        editable=False,
-        related_name="albums_edited",
-    )
-    created_at = models.DateTimeField(auto_now_add=True)
-    last_edited_at = models.DateTimeField(auto_now=True)
-
-    def save(self, *args, **kwargs):
-        # Ensure session relationship is available
-        if self.session_id:
-
-            # Generate semester_slug from date
-            if self.session.date:
-                month = self.session.date.month
-                if 9 <= month <= 12:
-                    season = "fall"
-                elif 1 <= month <= 4:
-                    season = "winter"
-                else:
-                    season = "summer"
-
-                # Fixed typo: semester_slug
-                self.semester_slug = f"{season}"
-
-            # Generate event_slug from session name
-            if hasattr(self.session, "name") and self.session.name:
-                # Fixed: assign directly to self.event_slug
-                self.event_slug = slugify(self.session.name)
-
-        # Call super().save() to persist changes to database
-        super().save(*args, **kwargs)
-
-    def __str__(self):
-        return f"Album for {self.session.name}"
-
-
-class Photo(models.Model):
-    album = models.ForeignKey(Album, on_delete=models.CASCADE, related_name="photos")
-    # Pillow handles image validation when saving this field
-    file = models.ImageField(upload_to="albums/photos/%Y/%m/%d/")
-    uploaded_at = models.DateTimeField(auto_now_add=True)
-
-    def __str__(self):
-        return f"Photo #{self.id}"
