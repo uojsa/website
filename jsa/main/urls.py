@@ -18,14 +18,6 @@ urlpatterns = [
     path("events/<int:id>/register/", views.event_register, name="event_register"),
     path("events/<slug:event_slug>/", views.event_detail, name="event_detail"),
 
-    ## Archive Routes ##
-    # index page that shows events as cards, divided per semester
-    path("archive/", views.archive_list, name="archive_list"),
-    path("archive/<int:year>/", views.archive_list, name="archive_list_year"),
-    path("archive/<int:year>/<slug:semester>", views.archive_list, name="archive_list_sem"),
-    # dedicated page for a single event"s photos
-    path("archive/<int:year>/<slug:semester>/<slug:event_slug>/", views.archive_detail, name="archive_detail"),
-
     # The "/team" path, about page
     path("team", views.team, name="team"),
 ]

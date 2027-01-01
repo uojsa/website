@@ -3,12 +3,41 @@ from django.utils import timezone
 from django.shortcuts import render, get_object_or_404
 from django.urls import reverse
 
-from .models import Event, EventSession, Album, Photo
+from .models import Event, EventSession, Photo
 
 # Create your views here.
 
 def home(request):
-    return render(request, "main/home.html")
+    # getting event types for page filtering
+    event_types = Event.EVENT_TYPES_CONFIG
+
+    # getting sessions from db
+    sessions = EventSession.objects.prefetch_related("poster").select_related("event").filter(
+        registration_deadline__gt=timezone.now()
+    ).order_by("-date", "-id")[:3]
+
+    # put sessions into list so i can pass event colour
+    sessions_list = [
+        {
+            "id": s.id,
+            "parent_event": s.event.name,
+            "type": s.event.event_type,
+            "colour": event_types[s.event.event_type]["colour"],
+            "title": s.name,
+            "description": s.banner,
+            "poster": s.poster,
+            "date": s.date,
+            "start_t": s.start_time,
+            "end_t": s.end_time,
+            "location": s.room if s.room else s.location,
+            "cost": "Free Entry" if s.cost == 0.00 else s.cost,
+            "room": s.room,
+            "page_url": reverse("event_register", args=[s.id]),
+        }
+        for s in sessions
+    ]
+
+    return render(request, "main/home.html", {"sessions" : sessions_list})
 
 def jcg(request):
     return render(request, "main/jcg.html")
@@ -83,40 +112,3 @@ def event_detail(request, event_slug):
 def event_register(request, id):
     session = get_object_or_404(EventSession, pk=id)
     return render(request, "event_register.html", {"session" : session})
-
-## Archive Views ##
-
-def archive_list(request, year=None, semester=None):
-    # get albums according to URL
-    albums = Album.objects.order_by("-session__date").prefetch_related("photos").all() 
-    if year is not None:
-        albums = Album.objects.select_related("session").filter(session__date__year=year).order_by("-session__date").prefetch_related("photos").all()
-        if semester is not None:
-            albums = albums.filter(semester_slug=semester)
-
-    # get all distinct years
-    years = (
-        Album.objects.values_list("session__date__year", flat=True)
-        .distinct()
-        .order_by("-session__date__year")
-    )
-
-    # returned context to template
-    context = {
-        "albums": albums,
-        "years": years,
-        "selected_year": year
-    }
-
-    return render(request, "archive_list.html", context)
-
-def archive_detail(request, year, semester, event_slug):
-    album = get_object_or_404(
-        Album.objects.select_related("session").prefetch_related(
-            Prefetch("photos", queryset=Photo.objects.order_by("-id"))
-        ),
-        session__date__year=year,
-        semester_slug=semester,
-        event_slug=event_slug,
-    )
-    return render(request, "archive_detail.html", {"album" : album})

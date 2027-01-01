@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  /* pink */
+  --color-pink-50: #fdf2f8;
+  --color-pink-100: #fce7f3;
+  --color-pink-200: #fbcfe8;
+  --color-pink-600: #FF4DAA;
+  --color-pink-700: #DB4291;
+  --color-pink-800: #B33676;
+  --color-pink-900: #8A295B;
+  /* blue */
+  --color-blue-50: #eef2fe;
+  --color-blue-100: #dbe3fd;
+  --color-blue-200: #b9c9fb;
+  --color-blue-600: #2d5bf3;
+  --color-blue-700: #0f45e6;
+  --color-blue-800: #0f39b8;
+  --color-blue-900: #0e2d8b;
+  /* amber */
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-600: #dfa70c;
+  --color-amber-700: #b28509;
+  --color-amber-800: #856407;
+  --color-amber-900: #594305;
+  /* purple */
+  --color-purple-50: #f5ebfe;
+  --color-purple-100: #ead3fd;
+  --color-purple-200: #d6a8fb;
+  --color-purple-600: #8b21f1;
+  --color-purple-700: #740fd2;
+  --color-purple-800: #5d0ca8;
+  --color-purple-900: #46097e;
+}
+
+@source inline("{bg,text,border}-{blue,amber,purple,pink}-{100,200,600,700,800}");
+@source inline("hover:{bg,text}-{blue,amber,purple,pink}-{200,700}");
+@source inline("group-hover:text-{blue,amber,purple,pink}-600");
+
+/**
+  * A catch-all path to Django template files, JavaScript, and Python files
+  * that contain Tailwind CSS classes and will be scanned by Tailwind to generate the final CSS file.
+  *
+  * If your final CSS file is not being updated after code changes, you may want to broaden or narrow
+  * the scope of this path.
+  */
+@source "../../../**/*.{html,py,js}";

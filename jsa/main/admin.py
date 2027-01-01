@@ -7,7 +7,7 @@ from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 from django.contrib.auth.models import User
 from nested_admin import NestedModelAdmin, NestedTabularInline
 from dragndrop_related.views import DragAndDropRelatedImageMixin
-from .models import Event, Container, Card, EventSession, Album, Photo, ExecRole, Sponsor, UserProfile
+from .models import Event, Container, Card, EventSession, Photo, ExecRole, Sponsor, UserProfile
 
 
 # define an inline admin form for UserProfile
@@ -146,7 +146,7 @@ class EventSessionAdmin(admin.ModelAdmin):
         "location",
         "room",
         "signup_link",
-        "poster_image",
+        "poster",
         "cost",
         "featured",
         "capacity",
@@ -212,149 +212,10 @@ class PhotoInline(admin.TabularInline):
     can_delete = True
     show_change_link = False
 
-@admin.register(Album)
-class AlbumAdmin(DragAndDropRelatedImageMixin, admin.ModelAdmin):
-    # overriding values for dragndrop library
-    related_manager_field_name = "photos"
-    related_model_field_name = "file"
-
-    # columns shown on album list page
-    list_display = ("session", "date", "num_photos", "created_by")
-
-    # fields on album page
-    fields = [
-        "session",
-        "full_slug",
-        "date",
-        "location",
-        "description",
-        "num_attendees",
-        "tag_name",
-        "additional_info_icon",
-        "additional_info", 
-        "created_by_info",
-        "last_edited_by_info"
-    ] 
-
-    # filters
-    list_filter = ("num_attendees", "session")
-
-    # search
-    search_fields = ("session__name", "date")
-
-    # non-editable
-    readonly_fields = (
-        "full_slug",
-        "date",
-        "location",
-        "created_by_info",
-        "last_edited_by_info"
-    )
- 
-    # inlines to add photos
-    inlines = [PhotoInline]
-
-    # makes the box smaller than default
-    formfield_overrides = {
-        models.TextField: {
-            "widget": Textarea(attrs={"rows": 3, "cols": 50})
-        },
-    }
-
-    @admin.display(description="Slug")
-    def full_slug(self, obj):
-        if obj.pk and obj.semester_slug and obj.event_slug:
-            slug_val = f"{obj.semester_slug}/{obj.event_slug}"
-        else:
-            slug_val = "-"
-
-        # Renders the help text in small gray text below the slug value
-        help_text = (
-            "Auto-generated URL path derived from session date and name."
-        )
-        return mark_safe(
-            f"<div>{slug_val}<br>"
-            f"<span style='color: #666; font-size: 11px;'>{help_text}</span></div>"
-        )
-
-    @admin.display(description="Date")
-    def date(self, obj):
-        if obj.pk and obj.session and obj.session.date:
-            date_val = obj.session.date
-        else:
-            date_val = "-"
-
-        # Renders the help text in small gray text below the slug value
-        help_text = (
-            "Auto-generated. Derived from session date."
-        )
-        return date_val
-        return mark_safe(
-            f"<div>{date_val}<br>"
-            f"<span style='color: #666; font-size: 11px;'>{help_text}</span></div>"
-        )
- 
-    @admin.display(description="Location")
-    def location(self, obj):
-        if obj.pk and obj.session and obj.session.location and obj.session.room:
-            location_val = f"{obj.session.location} | {obj.session.room}"
-        elif obj.pk and obj.session and obj.session.location:
-            location_val = f"{obj.session.location}"
-        else:
-            location_val = "-"
-        
-        # Renders the help text in small gray text below the slug value
-        help_text = (
-            "Auto-generated. Derived from session location."
-        )
-        return mark_safe(
-            f"<div>{location_val}<br>"
-            f"<span style='color: #666; font-size: 11px;'>{help_text}</span></div>"
-        )
-
-    @admin.display(description="Number of Photos")
-    def num_photos(self, obj):
-        if obj.pk and obj.photos:
-            photos_num = f"{obj.photos.count()}"
-        else:
-            photos_num = "None"
-
-        return photos_num 
-
-    @admin.display(description="Created By")
-    def created_by_info(self, obj):
-        if not obj.pk:
-            return "-"
-
-        user = obj.created_by.get_full_name() or obj.created_by.username if obj.created_by else "Unknown"
-        
-        if obj.created_at:
-            # Format date: 'Oct 15, 2026, 2:30 PM'
-            date_str = timezone.localtime(obj.created_at).strftime("%b %d, %Y, %I:%M %p")
-            return f"{user} at {date_str}"
-            
-        return f"{user}"
-
-    @admin.display(description="Last Edited By")
-    def last_edited_by_info(self, obj):
-        if not obj.pk:
-            return "-"
-
-        user = obj.last_edited_by.get_full_name() or obj.last_edited_by.username if obj.last_edited_by else "Unknown"
-        
-        if obj.last_edited_at:
-            # Format date: 'Oct 15, 2026, 2:30 PM'
-            date_str = timezone.localtime(obj.last_edited_at).strftime("%b %d, %Y, %I:%M %p")
-            return f"{user} at {date_str}"
-            
-        return f"{user}"
-
-    def save_model(self, request, obj, form, change):
-        if not change:
-            obj.created_by = request.user
-        obj.last_edited_by = request.user
-        obj.save()
-
 # other models
 admin.site.register(ExecRole)
 admin.site.register(Sponsor)
+
+@admin.register(Photo)
+class PhotoAdmin(admin.ModelAdmin):
+    list_display = ("id", "file")

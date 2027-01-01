@@ -6,7 +6,13 @@
 <!-- Full-Width Featured Event Banner -->
 {% if banner_event %}
 <header class="bg-slate-900 border-b border-slate-800 text-white relative overflow-hidden py-12 shadow-xl">
-    <div class="absolute top-0 right-0 w-1/2 h-full opacity-30 bg-[url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80')] bg-cover"></div>
+    {% if banner_event.poster %}
+    <div class="absolute top-0 right-0 w-1/2 h-full opacity-30 overflow-hidden pointer-events-none" aria-hidden="true">
+        <img src="{{ banner_event.poster.file.url }}"
+             alt=""
+             class="w-full h-full object-center">
+    </div>
+    {% endif %}
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <span class="bg-pink-600 text-[10px] font-extrabold uppercase px-2.5 py-1 rounded mb-4 inline-block tracking-wider">
             {% if banner_event.featured %}Featured Event{% else %}Upcoming Event{% endif %}
@@ -65,12 +71,6 @@
                     {% endfor %}
                 </div>
             </div>
-
-            <div class="bg-pink-50 p-6 rounded-2xl border border-pink-100">
-                <h4 class="font-bold text-pink-900 mb-2">Host an Event?</h4>
-                <p class="text-pink-800 text-xs mb-4 leading-relaxed">Have an idea for a collaboration or a workshop? We'd love to hear it!</p>
-                <a href="#" class="text-pink-600 text-sm font-bold hover:underline">Contact the VP Events &rarr;</a>
-            </div>
         </aside>
 
         <!-- Main Content Area -->
@@ -79,7 +79,7 @@
             <div class="flex flex-wrap items-center justify-between mb-8 gap-4">
                 <div class="flex items-center gap-4">
                     <h2 id="calendar-month-year" class="text-2xl font-bold text-slate-800">March 2026</h2>
-                    <div class="flex bg-white border border-slate-200 rounded-lg overflow-hidden">
+                    <div class="flex bg-white/50 backdrop-blur-[1px] shadow-sm rounded-lg overflow-hidden">
                         <button id="prev-month-btn" onclick="changeMonth(-1)" class="px-4 p-2 hover:bg-slate-50 border-r border-slate-200 disabled:opacity-40 disabled:cursor-not-allowed">
                             <i class="fa-solid fa-chevron-left"></i>
                         </button>
@@ -87,11 +87,11 @@
                             <i class="fa-solid fa-chevron-right"></i>
                         </button>
                     </div>
-                    <button onclick="resetToToday()" class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium hover:bg-slate-50 transition">Today</button>
+                    <button onclick="resetToToday()" class="px-4 py-2 bg-white/50 backdrop-blur-[1px] shadow-sm rounded-lg text-sm font-medium hover:bg-slate-50 transition">Today</button>
                 </div>
                 
                 <!-- Desktop View Switcher -->
-                <div class="hidden md:flex bg-slate-200 p-1 rounded-xl">
+                <div class="hidden md:flex bg-white/50 backdrop-blur-[1px] p-1 shadow-sm rounded-xl">
                     <button id="btn-month-view" onclick="switchView('month')" class="px-4 py-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 transition">Month</button>
                     <button id="btn-list-view" onclick="switchView('list')" class="px-4 py-1.5 bg-white shadow-sm rounded-lg text-sm font-bold text-slate-900 transition">List</button>
                 </div>
@@ -100,8 +100,8 @@
             <!-- DESKTOP VIEW (Hidden on mobile) -->
             <div class="hidden md:block">
                 <!--  MONTH GRID  -->
-                <div id="view-month" class="hidden bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
-                    <div class="grid grid-cols-7 bg-slate-50 border-b border-slate-200">
+                <div id="view-month" class="hidden bg-white/10 backdrop-blur-[8px] border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
+                    <div class="grid grid-cols-7 bg-slate-50/10 backdrop-blur-[8px] border-b border-slate-200">
                         <div class="p-4 text-center text-xs font-bold text-slate-400 uppercase tracking-widest">Sun</div>
                         <div class="p-4 text-center text-xs font-bold text-slate-400 uppercase tracking-widest">Mon</div>
                         <div class="p-4 text-center text-xs font-bold text-slate-400 uppercase tracking-widest">Tue</div>
@@ -117,11 +117,11 @@
                 </div>
     
                 <!-- DESKTOP VIEW 2: 4-COLUMN TABLE (Only shown when "List" toggled on Desktop) -->
-                <div id="view-list" class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
+                <div id="view-list" class="bg-white/10 backdrop-blur-[8px] border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
                     <div class="overflow-x-auto">
                         <table class="w-full text-left border-collapse">
                             <thead>
-                                <tr class="bg-slate-50 border-b border-slate-200 text-xs font-bold text-slate-400 uppercase tracking-widest">
+                                <tr class="bg-slate-50/10 backdrop-blur-[8px] border-b border-slate-200 text-xs font-bold text-slate-400 uppercase tracking-widest">
                                     <th class="p-4 sm:px-6">Event Name</th>
                                     <th class="p-4 sm:px-6">Date & Time</th>
                                     <th class="p-4 sm:px-6">Registration Deadline</th>
@@ -237,7 +237,7 @@
 
             for (let i = firstDayIndex; i > 0; i--) {
                 gridContainer.innerHTML += `
-                    <div class="min-h-[120px] p-2 border-r border-b border-slate-100 text-slate-300 bg-slate-50/50">
+                    <div class="min-h-[120px] p-2 border-r border-b border-slate-100/50 text-slate-300 bg-slate-50/50">
                         <span class="text-sm">${prevMonthDays - i + 1}</span>
                     </div>`;
             }
@@ -257,7 +257,7 @@
                 `).join('');
 
                 gridContainer.innerHTML += `
-                    <div class="min-h-[120px] p-2 border-r border-b border-slate-100 ${dayEvents.length ? 'bg-pink-50/20' : ''}">
+                    <div class="min-h-[120px] p-2 border-r border-b border-slate-100/50 ${dayEvents.length ? 'bg-pink-50/70' : ''}">
                         <span class="text-sm font-semibold text-slate-700">${day}</span>
                         ${eventsHTML}
                     </div>`;
@@ -297,7 +297,7 @@
                     `;
 
                     listContainer.innerHTML += `
-                        <tr class="hover:bg-slate-50 transition border-b border-slate-100">
+                        <tr class="hover:bg-slate-50/50 transition border border-slate-100">
                             <td class="p-4 sm:px-6 align-middle">
                                 <a href="${e.page_url}">
                                     <span class="bg-${e.colour}-100 text-${e.colour}-700 px-2.5 py-1 rounded-md text-xs font-bold inline-block hover:bg-${e.colour}-200 transition">
@@ -347,7 +347,7 @@
                     `;
 
                     mobileContainer.innerHTML += `
-                        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-md transition-shadow group">
+                        <div class="bg-white/10 backdrop-blur-[8px] rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-md transition-shadow group">
                                 <div>
                                     <!-- Event Banner Image -->
                                     <a href="${e.page_url}">
